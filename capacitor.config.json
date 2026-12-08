@@ -1,0 +1,7 @@
+{
+  "appId": "com.zumbitycoon.game",
+  "appName": "Zumbi Tycoon 3D",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#060a12"
+}
